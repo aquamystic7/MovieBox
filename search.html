@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MovieBox | Search Movies</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="conatiner">
+            <div class="logo"><a href="/">MovieBox</a>"</div>
+        </div>
+    </header>
+    <!--Search Movies-->
+    <section class="search">
+        <div class="container">
+            <div class="alert"></div>
+            <form action="/search.html" class="search-form">
+                <div class="search-flex">
+                    <input type="text" name="search-term" id="search-term" placeholder="Search for the Movie..." />
+                    <button class="btn" type="submit">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
+    <!-- Search Result -->
+     <section id="search-results-wrapper" class="conatiner">
+        <heading id="search-results-heading"></heading>
+        <div id="search-result" class="grid">
+        </div>
+        <div id="pagination"></div>
+     </section>
+     <!--Footer-->
+     <footer class="main-footer">
+        <div class="conatiner">
+            <div class="logo"><span>MovieBox</span></div>
+            <div class="social-links">
+                <a href="https://github.com/aquamystic7" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://instagram.com/lowkey_xgly" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://discord.com/users/1540318988595367937" target="_blank"><i class="fab fa-discord"></i></a>
+            </div>
+        </div>
+     </footer>
+     <div class="spinner"></div>
+</body>
+</html>
