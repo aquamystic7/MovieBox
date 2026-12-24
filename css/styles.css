@@ -8,7 +8,7 @@
 :root {
     --color-primary: #020d18;
     --color-secondary: #f1c40f;
-    --color-tertiary: darkred;
+    --color-tertiary: #6A5ACD;
 }
 body {
     font-family: 'Poppins' sans-serif;
@@ -163,4 +163,40 @@ section h2{
     flex-direction: column;
     justify-content: center;
     align-items: center;
+}
+.swiper-slide img{
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+    display: block;
+}
+.swiper-rating {
+    padding: 10px;
+}
+/* Movie Details */
+.details-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 50px 0 30px;
+}
+@media (max-width: 700) {
+    .details-top {
+        display: block;
+        margin-bottom: 40px;
+        padding-bottom: 20px;
+        border-bottom: #ccc solid 1px;
+    }
+}
+.details.top img{
+    width: 400px;
+    height: 100%;
+    margin-right: 60px;
+    object-fit: cover;
+}
+.details-top p{
+    margin: 20px 0;
+}
+.details-top .btn{
+    margin-top: 20px;
 }
