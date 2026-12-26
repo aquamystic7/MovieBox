@@ -14,21 +14,21 @@ const global = {
 };
 // Display 10 most popular movies
 async function displayPopularItems(endpoint, containerId, altTextProperty) {
-    const { result } = await fetchAPIData(endpoint);
+    const { results } = await fetchAPIData(endpoint);
 
-    result.forEach((Item) => {
+    results.forEach((item) => {
         const div = document.createElement('div');
         div.classList.add('card');
         div.innerHTML = `
-        <a href="${endpoint.include('movie') ? 'movie'}-details.html?id=${Item.id}">
-        ${Item.poster_path
+        <a href="${endpoint.includes('movie') ? 'movie' : 'tv'}-details.html?id=${item.id}">
+        ${item.poster_path
             ? ` <img
-            src="https://image.tmdb.org/t/p/w500/${Item.poster_path}"
+            src="https://image.tmdb.org/t/p/w500/${item.poster_path}"
             class="card-img-top"
             alt="${item[altTextProperty]}"
             />`
         : `<img
-            src="../images/no-image.png
+            src="../images/no-image.png"
             class="card-img-top"
             alt ="${item[altTextProperty]}"
             />`
